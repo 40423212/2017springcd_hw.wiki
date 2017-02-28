@@ -9,3 +9,5 @@
 `ipconfig /all 查詢ip`
 
 `https://192.168.1.24/2017springvcp_hw/index`
+
+`在使用ip開啟stunnel的時候發生錯誤，正在尋求方法`
