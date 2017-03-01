@@ -15,3 +15,5 @@
 `https://ethercalc.org/vrqpx2z7ck9v   座位分組`
 
 `https://192.168.1.15/2017springvcp_hw/wiki`
+
+'組員:12組長 04 09 17 18 24 39 40 53 54 '
