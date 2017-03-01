@@ -11,3 +11,5 @@
 `https://192.168.1.24/2017springvcp_hw/index`
 
 `在使用ip開啟stunnel的時候發生錯誤，正在尋求方法`
+`---week2----`
+`https://ethercalc.org/vrqpx2z7ck9v   座位分組`
